@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "ternary": {
+      "url": "https://core-api.ternary.app/mcp"
+    }
+  }
+}

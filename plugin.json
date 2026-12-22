@@ -1,0 +1,21 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "ternary",
+  "displayName": "Ternary",
+  "version": "1.0.0",
+  "description": "Ask about your cloud, SaaS and AI spend in Ternary: cost breakdowns, budgets, anomalies, savings recommendations and reports.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "What were my top 5 cloud services by cost last month?",
+    "Which budgets are forecast to go over this month?",
+    "How much did we spend on AI last quarter, by provider?"
+  ],
+  "author": {
+    "name": "Ternary",
+    "url": "https://ternary.app"
+  },
+  "homepage": "https://ternary.app",
+  "repository": "https://github.com/TernaryInc/ternary-mcp-plugin",
+  "license": "Apache-2.0",
+  "keywords": ["cloud costs", "saas spend", "ai spend", "budgets", "finops", "mcp"]
+}
