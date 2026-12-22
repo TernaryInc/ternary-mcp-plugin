@@ -1,0 +1,14 @@
+{
+  "name": "ternary",
+  "version": "1.0.0",
+  "description": "Ask about your cloud, SaaS and AI spend in Ternary: cost breakdowns, budgets, anomalies, savings recommendations and reports.",
+  "mcpServers": {
+    "ternary": {
+      "httpUrl": "https://core-api.ternary.app/mcp",
+      "oauth": {
+        "enabled": true,
+        "clientId": "https://core-api.ternary.app/oauth/client-metadata.json"
+      }
+    }
+  }
+}
