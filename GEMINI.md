@@ -14,6 +14,11 @@ recalculate or estimate them.
 The tools write only a saved report and feedback to Ternary. Do either only
 when the user asks.
 
+Setup: the user needs an existing Ternary account with access to at least one
+tenant. The full install steps are in the README:
+https://github.com/TernaryInc/ternary-mcp-plugin#gemini-cli. More
+troubleshooting is at https://github.com/TernaryInc/ternary-mcp-plugin#troubleshooting.
+
 If the tools are missing, or calls fail with an authorization error, tell the
 user to run `/mcp auth ternary` and sign in with their Ternary account. If the
 user's organization is on the EU region, point them to the "EU region" section

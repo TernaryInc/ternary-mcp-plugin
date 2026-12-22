@@ -123,6 +123,24 @@ Gemini CLI installs with auto-update pick up the new commit.
 
 Changes to `main` need a pull request with one approval.
 
+## Owner and support
+
+Ternary, Inc. owns and maintains this repository and releases new versions.
+
+For a problem with the plugin or the extension, open an issue at
+https://github.com/TernaryInc/ternary-mcp-plugin/issues.
+
+For a problem with your Ternary account or data, open the user menu in Ternary
+and choose "Create a Support Ticket".
+
+Documentation: https://docs.ternary.app.
+
 ## License
 
-Apache 2.0. See `LICENSE`.
+Copyright 2026 Ternary, Inc.
+
+Licensed under the Apache License, Version 2.0. See `LICENSE`.
+
+"Ternary" and the Ternary logo are trademarks of Ternary, Inc. The license does
+not grant permission to use them, except as needed to describe the origin of
+this work.
